@@ -1,0 +1,5 @@
+1
+1 Popcorn Salt (5) 20.000
+a TOTAL 20,000
+CASH 50.000.
+CHANGED pipe

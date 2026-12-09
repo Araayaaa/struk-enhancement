@@ -1,0 +1,5 @@
+1 Popcorn Salt Bucket 65.000
+65.000
+TOTAL
+CASH 65.000
+CHANGED 0

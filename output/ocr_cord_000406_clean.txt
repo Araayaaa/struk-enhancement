@@ -1,0 +1,7 @@
+: 4 TT
+w 8.000 6.000
+Subtotal “om
+Pajak
+
+Total 6.008
+Tunal 6.008,

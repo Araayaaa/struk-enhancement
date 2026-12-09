@@ -1,0 +1,3 @@
+= TOTAL 23,000
+ae CASH 23,000
+: CHANGE 0

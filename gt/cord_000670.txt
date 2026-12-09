@@ -1,0 +1,4 @@
+Jenis BBM Solar
+Liter 38,835
+Harga/liter Rp. 5.150
+Total Rp. 200.000

@@ -1,0 +1,10 @@
+1 Tea Latte
++Hot 20.000
++M
+Subtotal
+Total 20.000
+20.000
+CASH
+20.000
+Kembalian
+0

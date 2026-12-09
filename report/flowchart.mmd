@@ -1,0 +1,19 @@
+flowchart TD
+    A[Input photo] --> B[to_gray]
+    B --> B2["crop_receipt<br/>(bright blob -> perspective warp)"]
+    B2 --> C["correct_illumination<br/>(median -> closing -> divide by background)"]
+    C --> D["denoise<br/>median / nlm / bilateral"]
+    D --> E["deskew<br/>(projection-profile angle)"]
+    E --> F["enhance_contrast<br/>CLAHE"]
+    F --> G["sharpen<br/>unsharp mask"]
+    G --> H{binarize?}
+    H -- none --> K[Enhanced gray image]
+    H -- "sauvola / otsu / adaptive" --> I[binarize]
+    I --> J["cleanup<br/>open + close"]
+    J --> K2[Enhanced binary image]
+    K --> L[Tesseract OCR ind+eng]
+    K2 --> L
+    L --> M[Normalize text]
+    M --> N["CER / WER vs gt"]
+    K --> O["Contrast, entropy, sharpness<br/>PSNR / SSIM vs clean"]
+    K2 --> O
